@@ -1,0 +1,11 @@
+.logo {
+    display: flex; 
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #0037fe;
+}
+
+.logo svg {
+    margin-right: 8px;
+}
