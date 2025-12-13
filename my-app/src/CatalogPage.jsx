@@ -66,7 +66,7 @@ const CatalogPage = () => {
     if (isLoading) {
         content = <Loader />; 
     } else if (error) {
-        content = <p className="error-message" style={{ color: 'red', padding: '20px' }}>{error}</p>;
+        content = <p className="error-message" style={{ color: 'blue', padding: '20px' }}>{error}</p>;
     } else if (products.length === 0) {
         content = <p style={{ padding: '20px' }}>На жаль, за вашими критеріями товарів не знайдено.</p>;
     } else {
