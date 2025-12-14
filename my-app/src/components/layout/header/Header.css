@@ -13,3 +13,23 @@
     margin: 0 auto;
     padding: 0 20px;
 }
+.logout-btn {
+  margin-left: 16px;
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #d9534f;
+  background: transparent;
+  color: #d9534f;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #d9534f;
+  color: #ffffff;
+}
+
+.logout-btn:active {
+  transform: scale(0.97);
+}
